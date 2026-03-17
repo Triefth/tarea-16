@@ -1,0 +1,9 @@
+target/*/
+target/!*.jar
+target/*
+!target/*.jar
+*.log
+*.md
+.git/
+.idea/
+.DS_Store
